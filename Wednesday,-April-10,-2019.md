@@ -9,4 +9,5 @@
 * John said that it could be done, but the OAuth management would be the most difficult aspect of the project.
 * We realized we could scale-down that aspect of the project by making a single Github gist account for the entire Slack workspace and make all gists public. 
 ### Whiteboard images
-
+![whiteboard 1](https://github.com/slack-lackey/docs/blob/master/assets/whiteboards/04-10-2019-1.jpg)
+![whiteboard2](https://github.com/slack-lackey/docs/blob/master/assets/whiteboards/04-10-2019-2.jpg)
