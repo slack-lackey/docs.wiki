@@ -1,4 +1,3 @@
-## Wednesday, April 10, 2019
 ### Journal
 * The team met at 2:00 PM to more-formally brainstorm project ideas. We discussed possible projects that practice the concepts we've learned in our Code Fellows 401 course. 
 * The team landed on building a Slack Bot to help fellow students and developers save code snippets and images as Github gists and files in Google Drive. 
